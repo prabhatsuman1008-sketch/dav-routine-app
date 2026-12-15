@@ -1,0 +1,21 @@
+name: dav_routine_app
+description: DAV Public School Palanga Patna Routine App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+  shared_preferences: ^2.3.2
+  image_picker: ^1.1.2
+  google_mlkit_text_recognition: ^0.13.1
+  flutter_tts: ^4.0.2
+
+flutter:
+  uses-material-design: true
+  
